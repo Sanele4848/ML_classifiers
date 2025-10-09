@@ -1,4 +1,4 @@
-# 🤖 SciKit-Learn Classifier Showcase
+# SciKit-Learn Classifier Showcase
 
 This repository contains a Python script that demonstrates, compares, and visualizes various classification algorithms from the Scikit-learn library.
 
